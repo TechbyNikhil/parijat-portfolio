@@ -93,4 +93,4 @@ parijat-portfolio/
 * **Facebook**: [facebook.com/share/1K4HJi8RB1/](https://www.facebook.com/share/1K4HJi8RB1/)
 
 ---
-© 2026 Parijat Yadav. All Rights Reserved.
+© 2026 Parijat Yadav. Made with ❤️ by Nikhil Pathak All Rights Reserved.
