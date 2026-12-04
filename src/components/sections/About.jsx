@@ -147,7 +147,7 @@ const About = () => {
               </div>
 
               <p className="text-lg sm:text-xl font-bold text-white leading-snug">
-                Hi, I’m Mayur Yadav!
+                Hi, I’m Parijat Yadav!
               </p>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
