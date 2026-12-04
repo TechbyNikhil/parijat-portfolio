@@ -162,7 +162,7 @@ const Skills = () => {
                 key={idx}
                 className="px-3 py-1.5 rounded-lg bg-slate-900/90 text-xs sm:text-sm font-mono text-slate-300 border border-slate-800 hover:border-cyan-400/40 hover:text-cyan-300 transition-all duration-200 hover:scale-105 shadow-sm"
               >
-                #{tag}
+                {tag}
               </span>
             ))}
           </div>
