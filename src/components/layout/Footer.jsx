@@ -150,7 +150,7 @@ const Footer = ({ onOpenResume }) => {
 
         {/* Bottom Copyright & Credit Row */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
-          <p>© 2026 Parijat Yadav. All Rights Reserved.</p>
+          <p>© 2026 Parijat Yadav. Made with ❤️ by Nikhi Pathak. All Rights Reserved.</p>
           <div className="flex items-center gap-2">
             <span>Built with React, Vite &amp; Tailwind CSS</span>
           </div>
