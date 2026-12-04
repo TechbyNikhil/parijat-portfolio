@@ -149,7 +149,7 @@ const Skills = () => {
           className="mt-14 glass-card p-6 sm:p-8 rounded-2xl border border-white/5 text-center max-w-4xl mx-auto"
         >
           <p className="text-xs font-mono text-slate-400 uppercase tracking-widest mb-4">
-            Curated Knowledge Tags (Without Arbitrary Percentages)
+            Curated Knowledge Tags 
           </p>
           <div className="flex flex-wrap items-center justify-center gap-2.5">
             {[
