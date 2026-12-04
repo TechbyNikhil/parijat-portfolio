@@ -1,6 +1,6 @@
 export const personalInfo = {
-  name: "Majur Yadav",
-  preferredName: "Parijat Yadav",
+  name: "Parijat Yadav",
+  preferredName: "Mayur Yadav",
   title: "BCA (AI) Student | Aspiring Developer | Creative Thinker",
   email: "parijatyadav2@gmail.com",
   phone: "+91 9026483506",
