@@ -154,7 +154,7 @@ const Skills = () => {
           <div className="flex flex-wrap items-center justify-center gap-2.5">
             {[
               "C", "C++", "Java", "Python", "JavaScript", 
-              "React.js", "HTML5", "CSS3", "DSA", 
+              "React.js", "vite", "HTML5", "CSS3", "DSA", 
               "Git", "GitHub", "Power BI", 
               "Microsoft Excel", "Microsoft Word", "Canva"
             ].map((tag, idx) => (
