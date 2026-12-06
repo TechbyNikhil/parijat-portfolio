@@ -4,7 +4,7 @@ A modern personal portfolio website built for **Parijat Yadav** (also known as *
 
 ![Portfolio Preview](./public/parijat-photo.jpg)
 
-## ⚡ Tech Stack
+# ⚡ Tech Stack
 
 * **Core**: React 18, Vite
 * **Styling**: Tailwind CSS, Custom Glassmorphism System
@@ -83,7 +83,7 @@ parijat-portfolio/
    npm run preview
    ```
 
-## 👤 Contact & Links
+# 👤 Contact & Links
 
 * **Email**: [parijatyadav2@gmail.com](mailto:parijatyadav2@gmail.com)
 * **Phone**: +91 9026483506
