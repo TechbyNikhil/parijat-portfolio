@@ -20,7 +20,7 @@ A modern personal portfolio website built for **Parijat Yadav** (also known as *
 * **Secondary Accent**: `#22D3EE` (Cyan)
 * **Main Text**: `#F8FAFC`
 * **Secondary Text**: `#94A3B8`
-* **Typography**: Plus Jakarta Sans & JetBrains Mono
+* **Typography**: Plus Jakarta Sans & JetBrains Mono.
 
 ## 📂 Project Structure
 
